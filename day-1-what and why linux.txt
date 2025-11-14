@@ -1,0 +1,63 @@
+Day 1 — Understanding Linux & the Terminal - Get familiar with what Linux is and start using the terminal confidently.
+
+What Is Linux?
+--------------
+Linux = Kernel — the core of the operating system (handles memory, CPU, devices).
+
+Distribution (Distro) = Kernel + tools + UI
+
+Examples:
+----------
+1. Ubuntu / Debian — beginner friendly
+2. Fedora — modern and fast updates
+3 .Arch / Kali — advanced or security-focused
+4. Shell = program that lets you type commands (commonly bash or zsh).
+
+Think of it like: 🧩 Kernel (engine) → 🧰 Distro (car) → 🕹️ Shell (steering wheel)
+
+Why Linux Is Used Almost Everywhere
+-----------------------------------
+1. Servers & Cloud : Over 90% of web servers run Linux because it’s:
+  a. Lightweight
+  b. Secure
+  c. Scalable
+  d. Perfect for automation (DevOps, CI/CD)
+
+2. Developers’ Choice : Works well with programming languages (Python, C, Java, etc.) and Native support for Docker, Git, and system-level tools
+
+    Same environment as most production servers (so “it works on my machine” actually means something 😄)
+
+3. Stability & Uptime
+
+    Linux systems can run for years without rebooting.
+    That’s why it powers servers, routers, and even space missions (NASA uses it too 🚀).
+
+4. Security
+
+     User privilege model and open-source transparency make it much harder for malware to spread.
+
+5. Embedded Systems
+
+    From Android phones to IoT devices and routers — all use Linux-based kernels.
+
+Summary
+--------
+Linux = free, stable, customizable, secure, and made for performance.
+Windows = polished, user-friendly, but closed and heavier.
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------
+| Feature                 | 🐧 **Linux**                                                     | 🪟 **Windows**                                            |
+| |----------------------------------------------------------------- --------------------------| -----------------------------------------------------|
+|   Source Code           | Open-source (anyone can view, modify, or build)                  | Closed-source (Microsoft controls it)                     |---------------------------------------------------------------------------------------------------------------------------------------------------
+|   Cost                  | Free (most distributions)                                        | Paid license (Windows Pro, Server, etc.)                  |---------------------------------------------------------------------------------------------------------------------------------------------------
+|   Customization         | Highly customizable (kernel, shell, GUI, everything)             | Limited customization                                     |---------------------------------------------------------------------------------------------------------------------------------------------------
+|    Security             | Very secure — strong permission system, less targeted by malware | More vulnerable — large user base, security eploits |
+|---------------------------------------------------------------------------------------------------------------------------------------------------
+|   Performance           | Lightweight and fast (depends on distro)                         | Heavier resource usage                                    |---------------------------------------------------------------------------------------------------------------------------------------------------
+|   Software Management   | Uses package managers (`apt`, `dnf`, etc.)                       | Uses installers (`.exe`, `.msi`)                          |---------------------------------------------------------------------------------------------------------------------------------------------------
+|   Command Line          | Very powerful (bash, zsh)                                        | CMD/PowerShell — improving but less integrated            |---------------------------------------------------------------------------------------------------------------------------------------------------
+|   Usage Type            | Servers, DevOps, embedded systems, cybersecurity                 | Desktops, office, gaming                                  |---------------------------------------------------------------------------------------------------------------------------------------------------
+|   File System           | `/` root structure (case-sensitive)                              | Drive-based (`C:\`, `D:\`)                                |---------------------------------------------------------------------------------------------------------------------------------------------------
+|   Community Support     | Global open community                                            | Official Microsoft support + forums   
+----------------------------------------------------------------------------------------------------------------------------------------------------                    |
